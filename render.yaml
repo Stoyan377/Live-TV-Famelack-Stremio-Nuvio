@@ -1,0 +1,20 @@
+# Render Blueprint (https://render.com/docs/blueprint-spec).
+# Deploy with "New +" -> "Blueprint" and point Render at this repository.
+# PUBLIC_URL does not need to be set: the addon reads RENDER_EXTERNAL_URL.
+services:
+  - type: web
+    name: famelack-live-tv
+    runtime: node
+    plan: free
+    buildCommand: npm install --omit=dev
+    startCommand: node server.js
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: 22.11.0
+      - key: RELAY
+        value: "on"
+      - key: RELAY_SECRET
+        generateValue: true
+      - key: LOG_LEVEL
+        value: info

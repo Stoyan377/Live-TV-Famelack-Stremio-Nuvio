@@ -1,0 +1,11 @@
+.git
+.cache
+node_modules
+test
+test-support
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db

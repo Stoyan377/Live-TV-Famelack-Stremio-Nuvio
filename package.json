@@ -1,0 +1,28 @@
+{
+  "name": "famelack-tv-addon",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Unofficial Stremio and Nuvio live TV addon backed by Famelack's public TV directory.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test",
+    "smoke": "node scripts/smoke.js"
+  },
+  "keywords": [
+    "stremio",
+    "nuvio",
+    "stremio-addon",
+    "live-tv",
+    "iptv",
+    "famelack",
+    "hls",
+    "epg",
+    "xmltv"
+  ],
+  "license": "MIT"
+}
