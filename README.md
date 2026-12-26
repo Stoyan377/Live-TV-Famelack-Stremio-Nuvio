@@ -3,6 +3,10 @@
 An unofficial Stremio/Nuvio addon for watching free live TV channels listed in the public
 [Famelack TV directory](https://famelack.com/tv).
 
+**Live instance:** <https://famelack-live-tv.onrender.com/> — manifest:
+`https://famelack-live-tv.onrender.com/manifest.json`. It is hosted on Render's free plan, so the
+first request after a period of inactivity may take up to a minute while the service wakes up.
+
 It is a small, self-contained Node.js server with **zero npm dependencies**:
 
 - three TV catalogs — **Bulgarian TV** (every Bulgarian channel in one list, first in the
